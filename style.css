@@ -1,0 +1,88 @@
+*{
+    padding: 0;margin: 0;box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+    
+    display: flex;
+    height:600px;
+    
+    
+
+}
+.emo{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    width:25%;
+    text-align:start;
+    background-color: #d9d9d9;
+    gap:120px;
+    padding-right: 40px;
+    padding-top: 50px;
+    
+    
+
+}
+.three{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    align-items: baseline;
+    font-weight: 600;
+    
+}
+button{
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    width:110px;
+    border: black;
+    height:30px;
+
+}
+.help{
+    width:50%;
+    background: linear-gradient(to right, pink,white);
+    padding: 50px 50px;
+}
+.helping{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height:100%;
+        width:550px;
+        text-align: center;
+        font-size: 70px;
+        font-weight: bold;
+        padding:0px 100px;
+}
+
+
+.reg{
+    display: flex;
+    background-color: #d9d9d9;
+    flex-direction: column;
+    padding-top: 50px;
+    width:25%;
+    font-weight: 600;
+    align-items: center;
+}
+img{
+    padding-top: 40px;
+    height:300px;
+    width:100%;
+    border-bottom: 5px solid black;
+}
+.contact{
+    /* border:2px solid black; */
+    border-radius: ;
+    height:100px;
+    width:200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url("C:\Users\Admin\Desktop\demo\bg.png");
+}
